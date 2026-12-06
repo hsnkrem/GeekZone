@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeekZone — Sign in</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <div class="auth-wrap">
+        <div class="auth-card">
+            <div class="auth-logo">GeekZone<span class="dot">.</span></div>
+            <div class="dim">Rate. Review. Rank your ten.</div>
+
+            <div class="auth-tabs">
+                <button class="auth-tab is-active" data-tab="login">Sign in</button>
+                <button class="auth-tab" data-tab="register">Create account</button>
+            </div>
+
+            <form id="auth-form" autocomplete="off">
+                <div class="field">
+                    <label for="name">Username</label>
+                    <input class="input" id="name" name="name" required minlength="3" maxlength="50" />
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input class="input" id="password" name="password" type="password" required minlength="6" maxlength="100" />
+                </div>
+                <button class="btn btn--primary btn--block" id="submit-btn" type="submit">Sign in</button>
+                <div class="form-msg" id="msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

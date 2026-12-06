@@ -1,0 +1,250 @@
+The Shawshank Redemption, Frank Darabont, 1994, Drama
+The Godfather, Francis Ford Coppola, 1972, Drama, Crime
+The Godfather: Part II, Francis Ford Coppola, 1974, Drama, Crime
+The Dark Knight, Christopher Nolan, 2008, Drama, Action, Thriller, Crime
+12 Angry Men, Sidney Lumet, 1957, Drama
+Schindler's List, Steven Spielberg, 1993, Drama, Biography, History
+The Lord of the Rings: The Return of the King, Peter Jackson, 2003, Drama, Adventure, Fantasy, Action
+Pulp Fiction, Quentin Tarantino, 1994, Drama, Crime
+Il buono, il brutto, il cattivo, Sergio Leone, 1966, Western
+Fight Club, David Fincher, 1999, Drama
+The Lord of the Rings: The Fellowship of the Ring, Peter Jackson, 2001, Drama, Fantasy, Adventure
+Forrest Gump, Robert Zemeckis, 1994, Drama, Romance
+Star Wars: Episode V - The Empire Strikes Back, Irvin Kershner, 1980, Adventure, Fantasy, Action
+Inception, Christopher Nolan, 2010, Adventure, Action, Thriller
+The Lord of the Rings: The Two Towers, Peter Jackson, 2002, Drama, Fantasy, Adventure
+One Flew Over the Cuckoo's Nest, Milos Forman, 1975, Drama
+Goodfellas, Martin Scorsese, 1990, Drama, Crime
+The Matrix, Lana Wachowski, 1999, Action
+Shichinin no samurai, Akira Kurosawa, 1954, Drama, Adventure
+Cidade de Deus, Fernando Meirelles, 2002, Drama, Crime
+Se7en, David Fincher, 1995, Drama, Thriller, Mystery, Crime
+Star Wars, George Lucas, 1977, Adventure, Fantasy, Action
+The Silence of the Lambs, Jonathan Demme, 1991, Drama, Thriller, Crime
+It's a Wonderful Life, Frank Capra, 1946, Drama, Fantasy, Family
+La vita è bella, Roberto Benigni, 1997, War, Drama, Comedy, Romance
+The Usual Suspects, Bryan Singer, 1995, Thriller, Mystery, Crime
+Sen to Chihiro no kamikakushi, Hayao Miyazaki, 2001, Adventure, Animation, Mystery, Family, Fantasy
+Saving Private Ryan, Steven Spielberg, 1998, Drama, War
+Léon, Luc Besson, 1994, Drama, Thriller, Crime
+Spider-Man: Into the Spider-Verse, Bob Persichetti, 2018, Comedy, Adventure, Animation, Family, Action
+The Green Mile, Frank Darabont, 1999, Drama, Fantasy, Mystery, Crime
+Interstellar, Christopher Nolan, 2014, Drama, Adventure
+Psycho, Alfred Hitchcock, 1960, Thriller, Horror, Mystery
+American History X, Tony Kaye, 1998, Drama
+City Lights, Charles Chaplin, 1931, Drama, Comedy, Romance
+C'era una volta il West, Sergio Leone, 1968, Western
+Casablanca, Michael Curtiz, 1942, War, Drama, Romance
+Modern Times, Charles Chaplin, 1936, Drama, Comedy, Romance, Family
+The Pianist, Roman Polanski, 2002, Drama, Biography, War, Music
+Intouchables, Olivier Nakache, 2011, Drama, Biography, Comedy
+The Departed, Martin Scorsese, 2006, Drama, Thriller, Crime
+Terminator 2: Judgment Day, James Cameron, 1991, Action
+Back to the Future, Robert Zemeckis, 1985, Comedy, Adventure
+Whiplash, Damien Chazelle, 2014, Drama, Music
+Rear Window, Alfred Hitchcock, 1954, Thriller, Mystery
+Raiders of the Lost Ark, Steven Spielberg, 1981, Adventure, Action
+The Lion King, Roger Allers, 1994, Adventure, Animation, Family, Drama, Musical
+Gladiator, Ridley Scott, 2000, Drama, Adventure, Action
+The Prestige, Christopher Nolan, 2006, Drama, Thriller, Mystery
+Apocalypse Now, Francis Ford Coppola, 1979, Drama, War
+Memento, Christopher Nolan, 2000, Thriller, Mystery
+Alien, Ridley Scott, 1979, Horror
+The Great Dictator, Charles Chaplin, 1940, Drama, Comedy, War
+Nuovo Cinema Paradiso, Giuseppe Tornatore, 1988, Drama
+Hotaru no haka, Isao Takahata, 1988, War, Drama, Animation
+Avengers: Infinity War, Anthony Russo, 2018, Adventure, Fantasy, Action
+Sunset Blvd., Billy Wilder, 1950, Drama
+Das Leben der Anderen, Florian Henckel von Donnersmarck, 2006, Drama, Thriller
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb, Stanley Kubrick, 1964, Comedy
+Paths of Glory, Stanley Kubrick, 1957, Drama, War
+The Shining, Stanley Kubrick, 1980, Drama, Horror
+Django Unchained, Quentin Tarantino, 2012, Drama, Western
+WALL·E, Andrew Stanton, 2008, Adventure, Animation, Family
+Mononoke-hime, Hayao Miyazaki, 1997, Adventure, Fantasy, Animation
+Witness for the Prosecution, Billy Wilder, 1957, Drama, Thriller, Mystery, Crime
+American Beauty, Sam Mendes, 1999, Drama
+The Dark Knight Rises, Christopher Nolan, 2012, Action, Thriller
+Oldeuboi, Chan-wook Park, 2003, Thriller, Drama, Action, Mystery
+Aliens, James Cameron, 1986, Adventure, Action, Thriller
+Once Upon a Time in America, Sergio Leone, 1984, Drama, Crime
+Coco, Lee Unkrich, 2017, Comedy, Adventure, Animation, Family, Mystery, Music, Fantasy
+Das Boot, Wolfgang Petersen, 1981, War, Drama, Adventure, Thriller
+Citizen Kane, Orson Welles, 1941, Drama, Mystery
+Braveheart, Mel Gibson, 1995, Drama, Biography, War, History
+Vertigo, Alfred Hitchcock, 1958, Thriller, Romance, Mystery
+North by Northwest, Alfred Hitchcock, 1959, Thriller, Adventure, Mystery
+Reservoir Dogs, Quentin Tarantino, 1992, Drama, Thriller, Crime
+Star Wars: Episode VI - Return of the Jedi, Richard Marquand, 1983, Adventure, Fantasy, Action
+M - Eine Stadt sucht einen Mörder, Fritz Lang, 1931, Thriller, Mystery, Crime
+Kimi no na wa., Makoto Shinkai, 2016, Drama, Romance, Fantasy, Animation
+Amadeus, Milos Forman, 1984, Drama, Biography, History, Music
+Requiem for a Dream, Darren Aronofsky, 2000, Drama
+Dangal, Nitesh Tiwari, 2016, Drama, Biography, Action, Sport
+Taare Zameen Par, Aamir Khan, 2007, Drama, Family
+Lawrence of Arabia, David Lean, 1962, Biography, Adventure, Drama, War, History
+Eternal Sunshine of the Spotless Mind, Michel Gondry, 2004, Drama, Romance
+A Clockwork Orange, Stanley Kubrick, 1971, Drama, Crime
+3 Idiots, Rajkumar Hirani, 2009, Drama, Comedy
+2001: A Space Odyssey, Stanley Kubrick, 1968, Adventure
+Le fabuleux destin d'Amélie Poulain, Jean-Pierre Jeunet, 2001, Comedy, Romance
+Toy Story, John Lasseter, 1995, Comedy, Adventure, Animation, Family, Fantasy
+Double Indemnity, Billy Wilder, 1944, Drama, Thriller, Mystery, Crime
+Taxi Driver, Martin Scorsese, 1976, Drama, Crime
+Singin' in the Rain, Stanley Donen, 1952, Comedy, Romance, Musical
+Inglourious Basterds, Quentin Tarantino, 2009, War, Drama, Adventure
+Full Metal Jacket, Stanley Kubrick, 1987, Drama, War
+To Kill a Mockingbird, Robert Mulligan, 1962, Drama, Crime
+Ladri di biciclette, Vittorio De Sica, 1948, Drama
+The Kid, Charles Chaplin, 1921, Drama, Comedy, Family
+The Sting, George Roy Hill, 1973, Drama, Comedy, Crime
+Good Will Hunting, Gus Van Sant, 1997, Drama, Romance
+Toy Story 3, Lee Unkrich, 2010, Comedy, Adventure, Animation, Family, Fantasy
+Jagten, Thomas Vinterberg, 2012, Drama
+Snatch, Guy Ritchie, 2000, Comedy, Crime
+Scarface, Brian De Palma, 1983, Drama, Crime
+Monty Python and the Holy Grail, Terry Gilliam, 1975, Comedy, Adventure, Fantasy
+Per qualche dollaro in più, Sergio Leone, 1965, Western
+L.A. Confidential, Curtis Hanson, 1997, Drama, Thriller, Mystery, Crime
+The Apartment, Billy Wilder, 1960, Drama, Comedy, Romance
+Metropolis, Fritz Lang, 1927, Drama
+Jodaeiye Nader az Simin, Asghar Farhadi, 2011, Drama
+Indiana Jones and the Last Crusade, Steven Spielberg, 1989, Adventure, Fantasy, Action
+Rashômon, Akira Kurosawa, 1950, Drama, Mystery, Crime
+Up, Pete Docter, 2009, Adventure, Comedy, Animation, Family
+All About Eve, Joseph L. Mankiewicz, 1950, Drama
+Batman Begins, Christopher Nolan, 2005, Adventure, Action, Thriller
+Yôjinbô, Akira Kurosawa, 1961, Drama, Action, Thriller
+Some Like It Hot, Billy Wilder, 1959, Comedy, Romance
+Unforgiven, Clint Eastwood, 1992, Drama, Western
+Der Untergang, Oliver Hirschbiegel, 2004, Drama, Biography, War, History
+Die Hard, John McTiernan, 1988, Action, Thriller
+The Treasure of the Sierra Madre, John Huston, 1948, Drama, Western, Adventure
+Heat, Michael Mann, 1995, Drama, Thriller, Crime
+Ikiru, Akira Kurosawa, 1952, Drama
+Incendies, Denis Villeneuve, 2010, Drama, War, Mystery
+Raging Bull, Martin Scorsese, 1980, Drama, Biography, Sport
+The Great Escape, John Sturges, 1963, Thriller, Adventure, Drama, War, History
+Bacheha-Ye aseman, Majid Majidi, 1997, Drama, Family
+El laberinto del fauno, Guillermo del Toro, 2006, Drama, Fantasy, War
+Babam ve Oglum, Çagan Irmak, 2005, Drama, Family
+Chinatown, Roman Polanski, 1974, Drama, Thriller, Mystery
+The Third Man, Carol Reed, 1949, Thriller, Mystery
+Bohemian Rhapsody, Bryan Singer, 2018, Drama, Biography, Music
+Tonari no Totoro, Hayao Miyazaki, 1988, Fantasy, Animation, Family
+Hauru no ugoku shiro, Hayao Miyazaki, 2004, Adventure, Fantasy, Animation, Family
+Ran, Akira Kurosawa, 1985, Drama, Action
+Judgment at Nuremberg, Stanley Kramer, 1961, Drama, War
+El secreto de sus ojos, Juan José Campanella, 2009, Thriller, Drama, Romance, Mystery
+The Gold Rush, Charles Chaplin, 1925, Drama, Comedy, Adventure, Family
+The Bridge on the River Kwai, David Lean, 1957, War, Drama, Adventure
+A Beautiful Mind, Ron Howard, 2001, Drama, Biography
+Lock, Stock and Two Smoking Barrels, Guy Ritchie, 1998, Comedy, Crime
+Casino, Martin Scorsese, 1995, Drama, Crime
+Three Billboards Outside Ebbing, Missouri, Martin McDonagh, 2017, Drama, Comedy, Crime
+On the Waterfront, Elia Kazan, 1954, Drama, Thriller, Crime
+Det sjunde inseglet, Ingmar Bergman, 1957, Drama, Fantasy
+Inside Out, Pete Docter, 2015, Comedy, Adventure, Animation, Family, Drama, Fantasy
+The Elephant Man, David Lynch, 1980, Drama, Biography
+Room, Lenny Abrahamson, 2015, Drama, Thriller
+The Wolf of Wall Street, Martin Scorsese, 2013, Drama, Biography, Comedy, Crime
+Mr. Smith Goes to Washington, Frank Capra, 1939, Drama, Comedy
+V for Vendetta, James McTeigue, 2005, Drama, Action, Thriller
+Warrior, Gavin O'Connor, 2011, Drama, Sport
+Blade Runner, Ridley Scott, 1982, Thriller
+Dial M for Murder, Alfred Hitchcock, 1954, Thriller, Crime
+Smultronstället, Ingmar Bergman, 1957, Drama, Romance
+The General, Clyde Bruckman, 1926, Comedy, Adventure, Drama, Western, War, Action
+No Country for Old Men, Ethan Coen, 2007, Drama, Thriller, Crime
+Trainspotting, Danny Boyle, 1996, Drama
+There Will Be Blood, Paul Thomas Anderson, 2007, Drama
+The Sixth Sense, M. Night Shyamalan, 1999, Drama, Thriller, Mystery
+Gone with the Wind, Victor Fleming, 1939, War, Drama, Romance, History
+The Thing, John Carpenter, 1982, Horror, Mystery
+Fargo, Joel Coen, 1996, Drama, Thriller, Crime
+Gran Torino, Clint Eastwood, 2008, Drama
+Roma, Alfonso Cuarón, 2018, Drama
+The Deer Hunter, Michael Cimino, 1978, Drama, War
+Finding Nemo, Andrew Stanton, 2003, Adventure, Comedy, Animation, Family
+Idi i smotri, Elem Klimov, 1985, Drama, War
+The Big Lebowski, Joel Coen, 1998, Comedy, Crime
+Shutter Island, Martin Scorsese, 2010, Thriller, Mystery
+Sherlock Jr., Buster Keaton, 1924, Romance, Comedy, Action
+Kill Bill: Vol. 1, Quentin Tarantino, 2003, Action, Thriller, Crime
+Cool Hand Luke, Stuart Rosenberg, 1967, Drama, Crime
+Rebecca, Alfred Hitchcock, 1940, Thriller, Drama, Romance, Mystery
+Tôkyô monogatari, Yasujirô Ozu, 1953, Drama
+Mary and Max, Adam Elliot, 2009, Drama, Comedy, Animation
+Hacksaw Ridge, Mel Gibson, 2016, Drama, Biography, War, History
+Gone Girl, David Fincher, 2014, Drama, Thriller, Mystery, Crime
+How to Train Your Dragon, Dean DeBlois, 2010, Comedy, Adventure, Animation, Family, Fantasy, Action
+Sunrise: A Song of Two Humans, F.W. Murnau, 1927, Drama, Romance
+Relatos salvajes, Damián Szifron, 2014, Drama, Comedy, Thriller
+Jurassic Park, Steven Spielberg, 1993, Adventure, Thriller
+Into the Wild, Sean Penn, 2007, Drama, Biography, Adventure
+Life of Brian, Terry Jones, 1979, Comedy
+In the Name of the Father, Jim Sheridan, 1993, Drama, Biography
+The Truman Show, Peter Weir, 1998, Drama, Comedy
+The Grand Budapest Hotel, Wes Anderson, 2014, Drama, Comedy, Adventure
+Platoon, Oliver Stone, 1986, Drama, War
+Stand by Me, Rob Reiner, 1986, Drama, Adventure
+It Happened One Night, Frank Capra, 1934, Comedy, Romance
+Eskiya, Yavuz Turgul, 1996, Drama, Thriller, Crime
+Network, Sidney Lumet, 1976, Drama
+Stalker, Andrei Tarkovsky, 1979, Drama
+Persona, Ingmar Bergman, 1966, Drama, Thriller
+Salinui chueok, Joon-ho Bong, 2003, Thriller, Mystery, Drama, Action, Crime
+Ben-Hur, William Wyler, 1959, Drama, Adventure, History
+Hotel Rwanda, Terry George, 2004, Drama, Biography, War, History
+12 Years a Slave, Steve McQueen, 2013, Drama, Biography, History
+Million Dollar Baby, Clint Eastwood, 2004, Drama, Sport
+La passion de Jeanne d'Arc, Carl Theodor Dreyer, 1928, Drama, Biography, History
+Rush, Ron Howard, 2013, Drama, Biography, Action, Sport
+Andrey Rublev, Andrei Tarkovsky, 1966, Drama, Biography, History
+Le salaire de la peur, Henri-Georges Clouzot, 1953, Drama, Adventure, Thriller
+Before Sunrise, Richard Linklater, 1995, Drama, Romance
+Mad Max: Fury Road, George Miller, 2015, Adventure, Action, Thriller
+Les quatre cents coups, François Truffaut, 1959, Drama, Crime
+Prisoners, Denis Villeneuve, 2013, Drama, Thriller, Mystery, Crime
+Hachi: A Dog's Tale, Lasse Hallström, 2009, Drama, Family
+Spotlight, Tom McCarthy, 2015, Drama, History, Crime
+Logan, James Mangold, 2017, Drama, Action, Thriller
+Rang De Basanti, Rakeysh Omprakash Mehra, 2006, Drama, Comedy
+Amores perros, Alejandro G. Iñárritu, 2000, Drama, Thriller
+The Princess Bride, Rob Reiner, 1987, Romance, Fantasy, Adventure, Family
+Catch Me If You Can, Steven Spielberg, 2002, Drama, Biography, Crime
+Kaze no tani no Naushika, Hayao Miyazaki, 1984, Adventure, Fantasy, Animation
+Harry Potter and the Deathly Hallows: Part 2, David Yates, 2011, Drama, Fantasy, Adventure, Mystery
+Butch Cassidy and the Sundance Kid, George Roy Hill, 1969, Drama, Western, Biography, Crime
+Rocky, John G. Avildsen, 1976, Drama, Sport
+Barry Lyndon, Stanley Kubrick, 1975, War, Drama, Adventure, History
+Monsters, Inc., Pete Docter, 2001, Comedy, Adventure, Animation, Family, Fantasy
+The Grapes of Wrath, John Ford, 1940, Drama, History
+The Maltese Falcon, John Huston, 1941, Mystery
+Dead Poets Society, Peter Weir, 1989, Drama, Comedy
+Donnie Darko, Richard Kelly, 2001, Drama, Thriller
+The Terminator, James Cameron, 1984, Action
+Gandhi, Richard Attenborough, 1982, Drama, Biography, History
+Les diaboliques, Henri-Georges Clouzot, 1955, Thriller, Mystery, Drama, Horror, Crime
+La haine, Mathieu Kassovitz, 1995, Drama, Crime
+Groundhog Day, Harold Ramis, 1993, Comedy, Romance, Fantasy
+The Wizard of Oz, Victor Fleming, 1939, Fantasy, Adventure, Musical, Family
+Jaws, Steven Spielberg, 1975, Drama, Adventure, Thriller
+Le notti di Cabiria, Federico Fellini, 1957, Drama
+The Help, Tate Taylor, 2011, Drama
+Faa yeung nin wa, Kar-Wai Wong, 2000, Drama, Romance
+Mandariinid, Zaza Urushadze, 2013, Drama, War
+Before Sunset, Richard Linklater, 2004, Drama, Romance
+Paper Moon, Peter Bogdanovich, 1973, Drama, Comedy
+Ah-ga-ssi, Chan-wook Park, 2016, Drama, Romance, Thriller
+Paris, Texas, Wim Wenders, 1984, Drama
+The Best Years of Our Lives, William Wyler, 1946, War, Drama, Romance
+Tenkû no shiro Rapyuta, Hayao Miyazaki, 1986, Drama, Adventure, Fantasy, Animation
+Pirates of the Caribbean: The Curse of the Black Pearl, Gore Verbinski, 2003, Adventure, Fantasy, Action
+Blade Runner 2049, Denis Villeneuve, 2017, Drama, Thriller, Mystery
+La La Land, Damien Chazelle, 2016, Comedy, Romance, Music, Drama, Musical
+Guardians of the Galaxy, James Gunn, 2014, Adventure, Comedy, Action
+Fanny och Alexander, Ingmar Bergman, 1982, Drama
+Tsubaki Sanjûrô, Akira Kurosawa, 1962, Drama, Action, Thriller, Crime
+Gangs of Wasseypur, Anurag Kashyap, 2012, Comedy, Thriller, Drama, Action, Crime
+Drishyam, Nishikant Kamat, 2015, Drama, Thriller, Crime
